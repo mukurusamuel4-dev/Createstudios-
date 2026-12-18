@@ -1,0 +1,18 @@
+name: Build Create Studio APK
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download project
+        run: |
+          echo "The project source must be added to this repository before building."
+
+      - name: Build
+        run: echo "Ready for Create Studio source files"
